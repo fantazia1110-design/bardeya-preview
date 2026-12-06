@@ -99,19 +99,19 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
 .modal-box{border:3px solid #241708;border-radius:12px;background:linear-gradient(#123049,#0A1B29);
   box-shadow:0 0 0 3px #E8B23A,0 8px 0 rgba(0,0,0,.5);padding:10px}
 .read-box{width:640px}
-.card-box{width:560px}
+.card-box{width:600px}
 .read-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
 .read-head .tag{font-family:NK;font-weight:900;font-size:10px;color:#0A1B29;background:linear-gradient(#FFE08A,#E8A52A);
   border-radius:6px;padding:2px 8px}
 .read-head .reader{font-family:NK;font-weight:700;font-size:10px;color:#8CF0E2}
 .read-body{display:flex;gap:10px;align-items:flex-start}
 .read-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
-.read-name{font-family:NK;font-weight:900;font-size:15px;color:#FFD974;line-height:1.4}
+.read-name{font-family:NK;font-weight:900;font-size:17px;color:#FFD974;line-height:1.4}
 .read-type{font-family:NK;font-weight:700;font-size:10px;color:#9FD9D2}
 .read-fx{background:linear-gradient(#FFF6DA,#EBD7A4);border:2px solid #241708;border-radius:7px;padding:6px 8px;
-  font-size:12px;line-height:1.55;color:#2A1C10;min-height:64px}
+  font-size:13.5px;line-height:1.55;color:#2A1C10;min-height:64px}
 .read-stats{display:flex;gap:6px}
-.read-stats span{flex:1;height:26px;display:flex;align-items:center;justify-content:center;gap:5px;
+.read-stats span{flex:1;height:28px;display:flex;align-items:center;justify-content:center;gap:5px;
   border:2px solid #241708;border-radius:7px;font-family:NK;font-weight:900;font-size:13px;color:#2A1C10;
   background:linear-gradient(#FFE08A,#E8A52A)}
 .read-stats span.d{background:linear-gradient(#FFF6DA,#EBD7A4)}
@@ -286,16 +286,16 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
 #scr-duel .half{position:absolute;left:0;right:0;pointer-events:none}
 #scr-duel .half.top{top:38px;height:104px;background:linear-gradient(#3A1E22,#2A1620);opacity:.5;border-bottom:1px solid rgba(212,70,60,.3)}
 #scr-duel .half.bot{top:144px;height:206px;background:linear-gradient(#10312F,#0C2229);opacity:.45;border-top:1px solid rgba(42,158,148,.3)}
-#scr-duel .handband{position:absolute;left:0;right:0;top:274px;height:72px;background:linear-gradient(#0A1A26,#06121C);
+#scr-duel .handband{position:absolute;left:0;right:0;top:272px;height:78px;background:linear-gradient(#0A1A26,#06121C);
   border-top:2px solid #E8B23A;box-shadow:0 -6px 16px rgba(0,0,0,.55);pointer-events:none}
 
 /* الشرائط */
 .bar{position:absolute;left:0;right:0;display:flex;align-items:center;gap:6px;padding:0 8px;z-index:20;
   background:linear-gradient(#123049,#0C2033)}
-.bar.top{top:0;height:38px;border-bottom:2px solid #E8B23A}
+.bar.top{top:0;height:32px;border-bottom:2px solid #E8B23A}
 .bar.bot{bottom:0;height:40px;border-top:2px solid #E8B23A}
-.bar .who{font-family:NK;font-weight:900;font-size:11px;color:#F7D79A;white-space:nowrap;max-width:96px;overflow:hidden;text-overflow:ellipsis}
-.bar .num{font-family:NK;font-weight:900;font-size:19px;color:#FFD974;direction:ltr;line-height:1}
+.bar .who{font-family:NK;font-weight:900;font-size:11px;color:#F7D79A;white-space:nowrap;flex:0 0 auto;max-width:96px;overflow:hidden;text-overflow:ellipsis}
+.bar .num{font-family:NK;font-weight:900;font-size:21px;color:#FFD974;direction:ltr;line-height:1}
 .bar .b{flex:1;height:9px;border-radius:5px;background:#08202F;border:2px solid #2A1C10;overflow:hidden;min-width:40px}
 .bar .b i{display:block;height:100%;background:linear-gradient(#8CF0E2,#2A9E94);transition:width .25s}
 .bar .b.o i{background:linear-gradient(#FFB2A8,#D4463C)}
@@ -306,6 +306,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
 .tab{display:flex;align-items:center;justify-content:center;height:26px;padding:0 8px;border:2px solid #2A1C10;border-radius:7px;
   background:linear-gradient(#20465F,#132C3F);color:#CFE8F2;font-family:NK;font-weight:900;font-size:11px;white-space:nowrap;cursor:pointer}
 .tab.on{background:linear-gradient(#FFE08A,#E8A52A);color:#2A1C10}
+.tab.help{padding:0 6px;font-size:13px}
 .tab[disabled]{opacity:.45;cursor:not-allowed}
 
 /* الشريط الجانبي للمراحل */
@@ -319,17 +320,17 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
 /* الصفوف */
 .rows{position:absolute;left:82px;right:8px;top:0;z-index:10}
 .row{position:absolute;left:0;right:0;width:auto;display:flex;gap:6px;align-items:flex-start}
-#row-opp-mon{top:40px}
-#row-opp-sp{top:104px}
-#row-my-sp{top:150px}
-#row-my-mon{top:190px}
+#row-opp-mon{top:34px}
+#row-opp-sp{top:112px}
+#row-my-sp{top:152px}
+#row-my-mon{top:182px}
 #row-hand{top:276px;justify-content:center}
-.slot{position:relative;flex:0 0 calc((100% - 24px) / 5);width:calc((100% - 24px) / 5);height:62px;border:2px dashed rgba(255,211,116,.45);border-radius:9px;
+.slot{position:relative;flex:0 0 calc((100% - 24px) / 5);width:calc((100% - 24px) / 5);height:76px;border:2px dashed rgba(255,211,116,.45);border-radius:9px;
   background:linear-gradient(#12293B,#0C1E2C);display:flex;align-items:center;justify-content:center;cursor:pointer}
-.slot.sp{height:36px}
+.slot.sp{height:28px}
 .slot:after{content:'';position:absolute;left:50%;top:50%;width:14px;height:2px;background:rgba(255,211,116,.3);transform:translate(-50%,-50%)}
 .slot:before{content:'';position:absolute;left:50%;top:50%;width:2px;height:14px;background:rgba(255,211,116,.3);transform:translate(-50%,-50%)}
-.slot .rl{position:relative;z-index:2;font-family:NK;font-weight:900;font-size:10px;color:#FFD974;
+.slot .rl{position:relative;z-index:2;font-family:NK;font-weight:900;font-size:11px;color:#FFD974;
   background:#0C1E2C;border:2px solid #E8B23A;border-radius:6px;padding:1px 8px;line-height:1.5;white-space:nowrap}
 .slot.sp .rl{font-size:9px;padding:0 6px}
 .slot.hot{border-color:#8CF0E2;box-shadow:0 0 10px rgba(140,240,226,.5)}
@@ -345,19 +346,19 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
   border-radius:6px;font-family:NK;font-weight:900;font-size:9px;color:#FFD974;padding:0 8px;line-height:1.6}
 
 /* كارت الملعب المختصر */
-.tile{position:relative;width:calc((100% - 24px) / 5);height:62px;flex:0 0 calc((100% - 24px) / 5);border-radius:8px;padding:2px;overflow:hidden;
+.tile{position:relative;width:calc((100% - 24px) / 5);height:76px;flex:0 0 calc((100% - 24px) / 5);border-radius:8px;padding:2px;overflow:hidden;
   background:var(--tc);border:2px solid #2A1C10;box-shadow:0 3px 0 rgba(42,28,16,.45);cursor:pointer}
 .tile .in{position:relative;width:100%;height:100%;border-radius:5px;border:2px solid #2A1C10;
-  background:linear-gradient(#F9EFD4,#E7D2A4);display:flex;gap:3px;padding:2px;overflow:hidden}
-.tile .aw{position:relative;width:calc(var(--tw,146px) * .27);flex:0 0 calc(var(--tw,146px) * .27);border:2px solid #2A1C10;border-radius:4px;overflow:hidden;background:#000}
+  background:linear-gradient(#FFFDF2,#EFDDB4);display:flex;gap:3px;padding:2px;overflow:hidden}
+.tile .aw{position:relative;width:calc(var(--tw,146px) * .3);flex:0 0 calc(var(--tw,146px) * .3);border:2px solid #2A1C10;border-radius:4px;overflow:hidden;background:#000}
 .tile .aw img{width:100%;height:100%;object-fit:cover;display:block}
-.tile .tx{flex:1;display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0}
-.tile .nm{font-family:NK;font-weight:900;font-size:calc(var(--tw,146px) * .066);color:#2A1C10;background:#FFFBE9;border:2px solid #2A1C10;
-  border-radius:4px;text-align:center;line-height:1.3;white-space:nowrap;overflow:hidden;padding:0 2px}
-.tile .st{display:flex;gap:3px;font-family:NK;font-weight:900;font-size:calc(var(--tw,146px) * .076);line-height:1.2}
+.tile .tx{flex:1;display:flex;flex-direction:column;justify-content:center;gap:3px;min-width:0}
+.tile .nm{font-family:NK;font-weight:900;font-size:calc(var(--tw,146px) * .088);color:#1A1208;background:#FFFFFF;border:2px solid #2A1C10;
+  border-radius:4px;text-align:center;line-height:1.28;white-space:nowrap;overflow:hidden;padding:0 2px}
+.tile .st{display:flex;gap:3px;font-family:NK;font-weight:900;font-size:calc(var(--tw,146px) * .098);line-height:1.15}
 .tile .st span{flex:1;text-align:center;border-radius:3px;border:2px solid #2A1C10;
-  background:linear-gradient(#3A2712,#241708);color:#FFE9A8;direction:ltr}
-.tile .st .t{font-size:calc(var(--tw,146px) * .068);background:linear-gradient(#F1E2BE,#E0C894);color:#2A1C10}
+  background:linear-gradient(#2E1D0B,#180E04);color:#FFE9A8;direction:ltr}
+.tile .st .t{font-size:calc(var(--tw,146px) * .082);background:linear-gradient(#F1E2BE,#E0C894);color:#2A1C10}
 .tile .ai{position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#4B3A6E;color:#FFF8E7;
   border:2px solid #E8B23A;display:flex;align-items:center;justify-content:center;padding:2px;z-index:4}
 .tile .db{position:absolute;left:2px;bottom:2px;z-index:5;width:14px;height:14px;display:flex;align-items:center;justify-content:center;padding:1px}
@@ -369,18 +370,28 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
 .tile.back .in img{width:100%;height:100%;object-fit:cover;display:block}
 .tile.def .in{transform:rotate(90deg) scale(.86)}
 .tile.def .tx{display:none}
+/* كروت السحر والمصائد في صف قصير: شريط بالاسم بس */
+.tile.sp{height:28px;border-radius:7px}
+.tile.sp .in{flex-direction:row;align-items:center;gap:3px;padding:1px 2px}
+.tile.sp .aw{width:22px;flex:0 0 22px;height:100%}
+.tile.sp .aw .ai{display:none}
+.tile.sp .tx{gap:2px}
+.tile.sp .nm{font-size:calc(var(--tw,146px) * .078);line-height:1.2}
+.tile.sp .st{font-size:calc(var(--tw,146px) * .078);line-height:1.1}
+.tile.sp.back .in{display:block;padding:0}
+.tile.sp .db{display:none}
 
 /* كارت الإيد */
-.hcard{position:relative;width:92px;height:66px;flex:0 0 auto;border-radius:7px;padding:2px;overflow:hidden;
+.hcard{position:relative;width:92px;height:74px;flex:0 0 auto;border-radius:7px;padding:2px;overflow:hidden;
   background:var(--tc);border:2px solid #2A1C10;box-shadow:0 3px 0 rgba(42,28,16,.5);cursor:pointer}
 .hcard .in{position:relative;width:100%;height:100%;border-radius:4px;border:2px solid #2A1C10;overflow:hidden;
   background:linear-gradient(#F9EFD4,#E7D2A4);display:flex;flex-direction:column;padding:1px}
 .hcard .aw{position:relative;flex:1;border:1px solid #2A1C10;border-radius:3px;overflow:hidden;background:#000;min-height:0}
 .hcard .aw img{width:100%;height:100%;object-fit:cover;display:block}
-.hcard .nm{font-family:NK;font-weight:900;font-size:calc(var(--hw,92px) * .1);color:#2A1C10;background:#FFFBE9;border:1px solid #2A1C10;
-  border-radius:3px;text-align:center;line-height:1.25;white-space:nowrap;overflow:hidden;margin-top:1px}
-.hcard .st{display:flex;gap:2px;font-family:NK;font-weight:900;font-size:9px;line-height:1.15;margin-top:1px}
-.hcard .st span{flex:1;text-align:center;border-radius:2px;background:#2A1C10;color:#FFE9A8;direction:ltr}
+.hcard .nm{font-family:NK;font-weight:900;font-size:calc(var(--hw,92px) * .115);color:#1A1208;background:#FFFFFF;border:1px solid #2A1C10;
+  border-radius:3px;text-align:center;line-height:1.22;white-space:nowrap;overflow:hidden;margin-top:1px}
+.hcard .st{display:flex;gap:2px;font-family:NK;font-weight:900;font-size:calc(var(--hw,92px) * .12);line-height:1.12;margin-top:1px}
+.hcard .st span{flex:1;text-align:center;border-radius:2px;background:#180E04;color:#FFE9A8;direction:ltr}
 .hcard .ai{position:absolute;left:1px;top:1px;width:11px;height:11px;border-radius:50%;background:#4B3A6E;color:#FFF8E7;
   border:1px solid #E8B23A;display:flex;align-items:center;justify-content:center;padding:1px;z-index:4}
 .hcard.normal{--tc:#E8CE6A} .hcard.effect{--tc:#C97A2E} .hcard.god{--tc:#6B3FA0}
@@ -391,13 +402,13 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
 .hcard.dim{opacity:.55}
 
 /* تلميح + برومبت */
-.hint{position:absolute;left:82px;right:8px;top:255px;width:auto;height:16px;display:flex;align-items:center;justify-content:center;
-  font-family:NK;font-weight:700;font-size:10px;color:#8CF0E2;z-index:18;pointer-events:none;text-align:center}
-.prompt{position:absolute;left:82px;right:8px;top:246px;width:auto;display:none;align-items:center;justify-content:center;gap:6px;z-index:25}
+.hint{position:absolute;left:82px;right:8px;top:260px;width:auto;height:15px;display:flex;align-items:center;justify-content:center;
+  font-family:NK;font-weight:700;font-size:11px;color:#8CF0E2;z-index:18;pointer-events:none;text-align:center}
+.prompt{position:absolute;left:82px;right:8px;top:252px;width:auto;display:none;align-items:center;justify-content:center;gap:6px;z-index:25}
 .prompt.on{display:flex;background:linear-gradient(#0A1A26,#06121C);border:1px solid rgba(232,178,58,.45);
   border-radius:9px;padding:2px 8px;left:50%;right:auto;transform:translateX(-50%);
   width:max-content;max-width:calc(100% - 100px);box-shadow:0 4px 12px rgba(0,0,0,.6)}
-.prompt .msg{font-family:NK;font-weight:900;font-size:10px;color:#2A1C10;background:linear-gradient(#FFE08A,#E8A52A);
+.prompt .msg{font-family:NK;font-weight:900;font-size:11px;color:#2A1C10;background:linear-gradient(#FFE08A,#E8A52A);
   border:2px solid #2A1C10;border-radius:7px;padding:3px 8px;box-shadow:0 3px 0 rgba(0,0,0,.35)}
 .logbox{position:absolute;left:120px;right:120px;top:52px;width:auto;height:250px;display:none;flex-direction:column;z-index:40;
   background:rgba(6,16,26,.96);border:2px solid #E8B23A;border-radius:10px;padding:6px;box-shadow:0 8px 20px rgba(0,0,0,.6)}
@@ -687,6 +698,49 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
 }
 
 </style>
+<style>
+/* تعليم اللعب: علامات على الشاشة نفسها + الشرح المصوّر */
+.tut{position:absolute;inset:0;z-index:90;display:none}
+.tut.on{display:block}
+.tut-hole{position:absolute;display:none;border:3px solid #FFD974;border-radius:12px;pointer-events:none;
+  box-shadow:0 0 0 9999px rgba(3,9,15,.82),0 0 0 3px rgba(42,28,16,.9),0 0 22px rgba(255,217,116,.5);
+  transition:left .18s ease,top .18s ease,width .18s ease,height .18s ease}
+.tut-bub{position:absolute;width:320px;background:linear-gradient(#123049,#0A1B29);border:3px solid #241708;
+  border-radius:14px;box-shadow:0 0 0 3px #E8B23A,0 8px 0 rgba(0,0,0,.45);padding:8px 10px 9px;
+  display:flex;flex-direction:column;gap:5px}
+.tut.howto:before{content:'';position:absolute;inset:0;background:rgba(3,9,15,.84)}
+.tut.howto .tut-bub{width:396px;z-index:2}
+.tut-top{display:flex;align-items:center;justify-content:space-between}
+.tut-step{font-family:NK;font-weight:900;font-size:10px;color:#0A1B29;background:linear-gradient(#FFE08A,#E8A52A);
+  border-radius:6px;padding:1px 7px}
+.tut-dots{display:flex;gap:3px}
+.tut-dots i{width:6px;height:6px;border-radius:50%;background:#2A4A63;display:block}
+.tut-dots i.done{background:#2A9E94}
+.tut-dots i.on{background:#FFD974;box-shadow:0 0 6px rgba(255,217,116,.8)}
+.tut-title{font-family:NK;font-weight:900;font-size:15px;color:#FFD974;line-height:1.35}
+.tut-text{font-size:12px;line-height:1.65;color:#E8F2F8}
+.tut-visual{display:none;align-items:center;justify-content:center;gap:8px;min-height:38px;padding:2px 0}
+.tut-btns{display:flex;gap:6px;justify-content:flex-end;align-items:center}
+.tut-btns .btn{flex:0 0 auto}
+
+/* رسومات صغيرة جوه الشرح */
+.tv-lp{display:flex;align-items:center;gap:6px;font-family:NK;font-weight:900;font-size:11px;color:#CFE8F2}
+.tv-bar{width:74px;height:10px;border-radius:6px;background:#08202F;border:2px solid #2A1C10;overflow:hidden}
+.tv-bar i{display:block;height:100%;width:100%}
+.tv-bar.mine i{background:linear-gradient(#8CF0E2,#2A9E94)}
+.tv-bar.opp i{background:linear-gradient(#FFB2A8,#D4463C)}
+.tv-num{color:#FFD974;font-size:13px;direction:ltr}
+.tv-x{color:#FFD974;font-size:12px;padding:0 2px}
+.tv-flow{display:flex;align-items:center;gap:8px;font-family:NK;font-weight:900;font-size:11px;color:#2A1C10}
+.tv-flow span{background:linear-gradient(#FFE08A,#E8A52A);border:2px solid #241708;border-radius:8px;padding:5px 10px;
+  box-shadow:0 3px 0 rgba(0,0,0,.35)}
+.tv-flow i{color:#FFD974;font-style:normal;font-size:15px}
+.tv-prompt{display:flex;align-items:center;gap:5px;font-family:NK;font-weight:900;font-size:10px;color:#2A1C10}
+.tv-prompt b{background:linear-gradient(#FFE08A,#E8A52A);border:2px solid #241708;border-radius:7px;padding:3px 7px}
+.tv-prompt span{background:linear-gradient(#3FB2A8,#177A73);color:#FFF8E7;border:2px solid #241708;border-radius:7px;padding:3px 7px}
+.tv-prompt span.tv-ghost{background:linear-gradient(#F6EAD0,#DCC69B);color:#2A1C10}
+
+</style>
 <link rel="manifest" href="manifest.webmanifest">
 <script>if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </head>
@@ -766,6 +820,11 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
         <b>افتح صندوق</b>
         <small id="pack-cost">١٠٠ عملة · ٣ كروت</small>
       </button>
+      <button class="lobby-card" id="btn-howto">
+        <span class="ic">؟</span>
+        <b>شرح اللعب</b>
+        <small>خطوة بخطوة في ٣٠ ثانية</small>
+      </button>
       <button class="lobby-card" id="btn-reset">
         <span class="ic">↺</span>
         <b>ابدأ من جديد</b>
@@ -841,6 +900,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
       <div class="b"><i id="my-bar" style="width:100%"></i></div>
       <span class="cnt ex" id="extra-cnt" title="الرزمة الإضافية">الإضافي</span>
       <button class="tab sk" id="btn-skill">المهارة</button>
+      <button class="tab help" id="btn-help" title="شرح تاني">؟</button>
       <button class="tab" id="btn-log">السجل</button>
       <button class="tab" id="btn-speed">سرّع</button>
       <button class="tab" id="btn-sound">صوت</button>
@@ -981,6 +1041,25 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
       <div class="vsov-side"><div class="vsov-ph" id="vs-me"></div><b id="vs-me-name"></b><i id="vs-me-deck"></i></div>
       <div class="vsov-mid">VS</div>
       <div class="vsov-side"><div class="vsov-ph" id="vs-op"></div><b id="vs-op-name"></b><i id="vs-op-deck"></i></div>
+    </div>
+  </div>
+
+  <!-- تعليم اللعب: علامة على الشاشة نفسها -->
+  <div class="tut" id="tut">
+    <div class="tut-hole" id="tut-hole"></div>
+    <div class="tut-bub" id="tut-bub">
+      <div class="tut-top">
+        <span class="tut-step" id="tut-step">١ / ٧</span>
+        <span class="tut-dots" id="tut-dots"></span>
+      </div>
+      <div class="tut-visual" id="tut-visual"></div>
+      <h3 class="tut-title" id="tut-title"></h3>
+      <p class="tut-text" id="tut-text"></p>
+      <div class="tut-btns">
+        <button class="btn sm ghost" id="tut-back">رجوع</button>
+        <button class="btn sm ghost" id="tut-skip">تخطي الشرح</button>
+        <button class="btn sm" id="tut-next">التالي ›</button>
+      </div>
     </div>
   </div>
 
@@ -2607,7 +2686,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
     o = o || {};
     var c = C.CARDS[m.id];
     if (!m.faceUp) {
-      return '<div class="tile back" data-uid="' + m.uid + '"><div class="in"><img src="' + art('back') + '" alt=""></div></div>';
+      return '<div class="tile back' + (o.sp ? ' sp' : '') + '" data-uid="' + m.uid + '"><div class="in"><img src="' + art('back') + '" alt=""></div></div>';
     }
     var isDef = m.pos === 'def';
     var atk = R.atkOf(m), def = R.defOf(m);
@@ -2617,7 +2696,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
     } else {
       body = '<div class="st"><span class="t">' + (c.kind === 'spell' ? 'سحر' : 'مصيدة') + '</span></div>';
     }
-    return '<div class="tile ' + frameClass(c) + (isDef ? ' def' : '') + (o.sel ? ' sel' : '') +
+    return '<div class="tile ' + frameClass(c) + (isDef ? ' def' : '') + (o.sp ? ' sp' : '') + (o.sel ? ' sel' : '') +
       (o.tgt ? ' tgt' : '') + '" data-uid="' + m.uid + '"><div class="in">' +
       '<div class="aw"><img src="' + art(c.art) + '" alt="">' +
       (c.kind === 'monster' ? '<div class="ai">' + icon(c.attr) + '</div>' : '') + '</div>' +
@@ -2632,7 +2711,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
     var stats = c.kind === 'monster'
       ? '<div class="st"><span>' + c.atk + '</span><span>' + c.def + '</span></div>'
       : '<div class="st"><span>' + (c.kind === 'spell' ? 'سحر' : 'مصيدة') + '</span></div>';
-    var nf = o.w ? Math.max(7.5, Math.min(11, Math.round(o.w / 8.2))) : 11;
+    var nf = o.w ? Math.max(9, Math.min(13, Math.round(o.w / 7.6))) : 12;
     return '<div class="hcard ' + frameClass(c) + (o.playable ? ' playable' : '') + (o.sel ? ' sel' : '') +
       '" data-hand="' + o.index + '"><div class="in">' +
       '<div class="aw"><img src="' + art(c.art) + '" alt="">' +
@@ -2646,7 +2725,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
 
   function showRead(rev, onDone) {
     var c = C.CARDS[rev.id];
-    el('read-card').innerHTML = fullCard(c, 176);
+    el('read-card').innerHTML = fullCard(c, 188);
     el('read-name').textContent = c.name;
     el('read-type').textContent = (c.kind === 'monster'
       ? (c.race + ' · مستوى ' + c.level + ' · ' + ATTR_AR[c.attr] + (c.type === 'effect' ? ' · تأثير' : ' · عادي'))
@@ -2677,7 +2756,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
   });
 
   function openPopup(c, btnsHTML, extraNote) {
-    el('pop-card').innerHTML = fullCard(c, 176);
+    el('pop-card').innerHTML = fullCard(c, 188);
     el('pop-name').textContent = c.name;
     el('pop-type').textContent = (c.kind === 'monster'
       ? (c.race + ' · مستوى ' + c.level + ' · ' + ATTR_AR[c.attr])
@@ -2694,7 +2773,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
     var g = window.App.g; if (!g) return;
     var inst = g.hand.A[handIndex]; if (!inst) return;
     var c = C.CARDS[inst.id];
-    el('pop-card').innerHTML = fullCard(c, 176);
+    el('pop-card').innerHTML = fullCard(c, 188);
     el('pop-name').textContent = c.name;
     el('pop-type').textContent = c.kind === 'monster'
       ? (c.race + ' · مستوى ' + c.level + ' · ' + ATTR_AR[c.attr])
@@ -2923,6 +3002,147 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
 
 </script>
 <script>
+/* بردية الأرواح — تعليم اللعب: علامات على الشاشة نفسها + شرح مصوّر في اللوبي */
+(function () {
+  'use strict';
+  var C = window.Cards, UI = window.UI;
+  var T = { on: false, i: 0, steps: [], done: null, how: false };
+  window.Tutorial = T;
+
+  function el(id) { return document.getElementById(id); }
+  function scale() {
+    var m = /scale\(([\d.]+)\)/.exec(el('stage').style.transform || '');
+    return m ? parseFloat(m[1]) : 1;
+  }
+  /* مكان العنصر جوه إطار اللعبة (844×390) مهما كان معامل التكبير */
+  function boxOf(sel) {
+    if (!sel) return null;
+    var n = document.querySelector(sel);
+    if (!n) return null;
+    var a = n.getBoundingClientRect(), s = el('stage').getBoundingClientRect(), k = scale();
+    if (a.width < 2 || a.height < 2) return null;
+    return { x: (a.left - s.left) / k, y: (a.top - s.top) / k, w: a.width / k, h: a.height / k };
+  }
+  function card(id, w) { return UI.fullCard(C.CARDS[id], w || 92); }
+
+  /* ---------- ١) علامات على شاشة المبارزة ---------- */
+  var DUEL = [
+    { sel: '#row-hand', title: 'دي كروتك في إيدك',
+      text: 'أي كارت تدوس عليه بيتقرا الأول قبل ما يتلعب — القراءة إجبارية في اللعبة دي. دوست قرأت، هتلاقي أزرار اللعب.' },
+    { sel: '#row-my-mon', title: 'ده ملعبك',
+      text: '٥ أماكن للوحوش و٥ للسحر والمصائد. بتستدعي وحش واحد في الدور، والوحش الكبير محتاج تضحية.' },
+    { sel: '#row-opp-mon', title: 'وده ملعب الخصم',
+      text: 'الوحوش اللي هنا هي اللي هتهجم عليها في مرحلة القتال. الأرقام على الكارت: هجوم ودفاع.' },
+    { sel: '#btn-next', title: 'دورك ماشي بالمراحل',
+      text: 'سحب ← استعداد ← رئيسية ← قتال. دوس «التالي» تنقل للمرحلة اللي بعدها. مش لازم تستعجل.' },
+    { sel: '#btn-skill', title: 'مهارتك',
+      text: 'كل مصارع ليه مهارة، وبتشتغل مرة واحدة في المباراة. دوس الزرار ده وقت ما تحتاجها.' },
+    { sel: '#row-my-sp', title: 'سحر ومصائد',
+      text: 'المصيدة بتتحط مقفولة. لما الخصم يهجم بيظهرلك شريط ترد بيه — وتقدر ترد على الرد كمان.' },
+    { sel: '#my-lp', title: 'هدفك',
+      text: 'نقاط حياة الخصم (فوق) لازم توصل صفر. لو انت وصلت صفر، خسرت. يلا العب.' }
+  ];
+
+  /* ---------- ٢) الشرح المصوّر في اللوبي ---------- */
+  var HOWTO = [
+    { title: 'الهدف بسيط', text: 'تنافس خصم على نقاط الحياة. أول واحد ينزّل نقاط التاني لصفر بيكسب.',
+      visual: '<div class="tv-lp"><b>أنت</b><span class="tv-bar mine"><i></i></span><b class="tv-num">٨٠٠٠</b>' +
+        '<span class="tv-x">×</span><b>الخصم</b><span class="tv-bar opp"><i></i></span><b class="tv-num">٨٠٠٠</b></div>' },
+    { title: '١ · اقرأ الكارت الأول', text: 'أي كارت تدوس عليه بيتقرا قبل ما يتلعب: النوع والمستوى والتأثير كامل.',
+      visual: card('sunfalcon', 130) },
+    { title: '٢ · استدعى وحش', text: 'دوس كارت وحش في إيدك واختار «استدعاء هجوم». وحش واحد في الدور، والكبير محتاج تضحية.',
+      visual: '<div class="tv-flow"><span>دوس الكارت</span><i>←</i><span>استدعاء هجوم</span></div>' },
+    { title: '٣ · اهجم في مرحلة القتال', text: 'كمّل بالـ«التالي» لحد القتال، وبعدين دوس وحشك واختار وحش الخصم — أو هجوم مباشر لو ملعبه فاضي.',
+      visual: '<div class="tv-flow"><span>وحشك</span><i>⚔</i><span>وحش الخصم</span></div>' },
+    { title: '٤ · سحر ومصائد', text: 'بتتحط مقفولة. لما الخصم يهجم بيظهرلك شريط ترد بمصيدة، وتقدر ترد على الرد.',
+      visual: '<div class="tv-prompt"><b>الخصم بيهجم!</b><span>فخ الرمال</span><span class="tv-ghost">سيبها</span></div>' },
+    { title: '٥ · دمج وسيركرو', text: 'لو المادتين على ملعبك، تقدر تطلع وحش أقوى من الرزمة الإضافية (شريحة «الإضافي» تحت).',
+      visual: card('rahorakhty', 130) }
+  ];
+
+  function paint() {
+    var st = T.steps[T.i];
+    el('tut-step').textContent = (T.i + 1) + ' / ' + T.steps.length;
+    el('tut-title').textContent = st.title;
+    el('tut-text').textContent = st.text;
+    var vis = el('tut-visual');
+    vis.innerHTML = st.visual || '';
+    vis.style.display = st.visual ? 'flex' : 'none';
+    el('tut-dots').innerHTML = T.steps.map(function (s, i) {
+      return '<i class="' + (i === T.i ? 'on' : (i < T.i ? 'done' : '')) + '"></i>';
+    }).join('');
+    var last = T.i === T.steps.length - 1;
+    el('tut-next').textContent = last ? (T.how ? 'تمام، فهمت' : 'يلا نلعب ›') : 'التالي ›';
+    el('tut-skip').textContent = T.how ? 'إغلاق' : 'تخطي الشرح';
+    el('tut-back').style.visibility = T.i === 0 ? 'hidden' : 'visible';
+    layout(st);
+  }
+
+  function layout(st) {
+    var hole = el('tut-hole'), bub = el('tut-bub');
+    var stW = 844, stH = 390;
+    var r = T.how ? null : boxOf(st.sel);
+    if (r) {
+      hole.style.display = 'block';
+      hole.style.left = (r.x - 3) + 'px'; hole.style.top = (r.y - 3) + 'px';
+      hole.style.width = (r.w + 6) + 'px'; hole.style.height = (r.h + 6) + 'px';
+    } else {
+      hole.style.display = 'none';
+    }
+    var bw = bub.offsetWidth || 320, bh = bub.offsetHeight || 150;
+    if (!r) {
+      bub.style.left = Math.max(6, Math.round((stW - bw) / 2)) + 'px';
+      bub.style.top = Math.max(6, Math.round((stH - bh) / 2)) + 'px';
+      return;
+    }
+    var below = r.y + r.h + 10 + bh < stH - 6;
+    var top = below ? r.y + r.h + 10 : Math.max(6, r.y - bh - 10);
+    var left = r.x + r.w / 2 - bw / 2;
+    left = Math.max(8, Math.min(stW - bw - 8, left));
+    bub.style.left = Math.round(left) + 'px';
+    bub.style.top = Math.round(top) + 'px';
+  }
+
+  function start(steps, how, done) {
+    T.steps = steps; T.i = 0; T.how = !!how; T.done = done || null; T.on = true;
+    var root = el('tut');
+    if (!root) return;
+    root.classList.toggle('howto', T.how);
+    root.classList.add('on');
+    paint();
+  }
+  function finish() {
+    if (!T.on) return;
+    T.on = false;
+    el('tut').classList.remove('on');
+    var cb = T.done; T.done = null;
+    if (cb) cb();
+  }
+
+  T.duelCoach = function (done) { start(DUEL, false, done); };
+  T.howTo = function (done) { start(HOWTO, true, done); };
+  T.stop = finish;
+  T.steps = [];
+
+  document.addEventListener('click', function (e) {
+    if (!T.on) return;
+    if (e.target.closest('#tut-next')) {
+      if (window.SFX) SFX.ui();
+      if (T.i >= T.steps.length - 1) { finish(); return; }
+      T.i++; paint(); return;
+    }
+    if (e.target.closest('#tut-skip')) { if (window.SFX) SFX.ui(); finish(); return; }
+    if (e.target.closest('#tut-back')) {
+      if (window.SFX) SFX.ui();
+      if (T.i > 0) { T.i--; paint(); }
+      return;
+    }
+  });
+  window.addEventListener('resize', function () { if (T.on) layout(T.steps[T.i]); });
+})();
+
+</script>
+<script>
 /* بردية الأرواح — التطبيق: الشاشات، الحفظ، تشغيل المبارزة */
 (function () {
   'use strict';
@@ -3058,6 +3278,14 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
   UI.el('in-name').addEventListener('keydown', function (e) { if (e.key === 'Enter') UI.el('btn-login').click(); });
 
   UI.el('btn-play').addEventListener('click', function () { go('hero'); });
+  UI.el('btn-howto').addEventListener('click', function () {
+    if (!window.Tutorial) return;
+    window.Tutorial.howTo(function () { App.save.howto = 1; persist(); });
+  });
+  UI.el('btn-help').addEventListener('click', function () {
+    if (!window.Tutorial || !App.g) return;
+    window.Tutorial.duelCoach(null);
+  });
   UI.el('btn-hero-next').addEventListener('click', function () { go('deck'); });
   UI.el('btn-deck-next').addEventListener('click', function () { go('opponent'); });
   UI.el('btn-reset').addEventListener('click', function () {
@@ -3099,6 +3327,19 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
     if (window.SFX) SFX.music('duel');
     showVs(me, opp);
     say(opp.lines.start, opp, opp.skillName);
+    renderDuel();
+    /* أول مبارزة: شرح على الشاشة نفسها قبل ما الدور يبدأ */
+    if (window.Tutorial && !App.save.tut) {
+      setTimeout(function () {
+        if (!App.g || cur !== 'duel' || !window.Tutorial) { step(); return; }
+        window.Tutorial.duelCoach(function () {
+          App.save.tut = 1; persist();
+          UI.toast('تمام — دورك دلوقتي. دوس «التالي» تنقل مرحلة.');
+          step();
+        });
+      }, 1900);
+      return;
+    }
     step();
   };
 
@@ -3116,7 +3357,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
         var sel = App.mode && App.mode.type === 'target' && App.mode.uid === m.uid;
         var tgt = App.mode && App.mode.type === 'target' && side === 'B';
         var pick = App.mode && App.mode.type === 'tribute' && side === 'A' && App.mode.picked.indexOf(m.uid) >= 0;
-        return UI.tile(m, { sel: sel || pick, tgt: tgt && m.faceUp });
+        return UI.tile(m, { sel: sel || pick, tgt: tgt && m.faceUp, sp: kind === 'sp' });
       }
       return '<div class="slot' + (kind === 'sp' ? ' sp' : '') + '" data-zone="' + i + '">' +
         (i === lastEmpty ? '<span class="rl">' + label + '</span>' : '') + '</div>';
@@ -3310,7 +3551,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
     var monRow = UI.el('row-my-mon');
     var tw = monRow && monRow.clientWidth ? (monRow.clientWidth - 24) / 5 : 146;
     UI.el('stage').style.setProperty('--tw', tw.toFixed(1) + 'px');
-    var w = n ? Math.max(52, Math.min(92, Math.floor((rowW - (n - 1) * 5) / n))) : 92;
+    var w = n ? Math.max(64, Math.min(104, Math.floor((rowW - (n - 1) * 6) / n))) : 104;
     UI.el('stage').style.setProperty('--hw', w + 'px');
     var canPlay = g.active === 'A' && !g.pending && (g.phase === 'main1' || g.phase === 'main2');
     var mustDiscard = g.pending && g.pending.kind === 'discard' && g.pending.by === 'A';
