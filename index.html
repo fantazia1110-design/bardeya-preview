@@ -3240,7 +3240,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
   window.App = App;
 
   function defaultSave() {
-    return { name: '', avatar: 0, coins: 300, wins: 0, losses: 0, xp: 0, level: 1, owned: {} };
+    return { name: '', avatar: 0, coins: 300, wins: 0, losses: 0, xp: 0, level: 1, owned: {}, theme: 'tC' };
   }
   function load() {
     try {
@@ -3931,7 +3931,7 @@ body{background:radial-gradient(120% 130% at 50% 40%,#123049 0%,#0C2033 45%,#060
   function paintTheme() {
     var st = UI.el('stage');
     THEMES.forEach(function (t) { st.classList.remove(t); });
-    var id = THEMES.indexOf(App.save.theme) >= 0 ? App.save.theme : 'tA';
+    var id = THEMES.indexOf(App.save.theme) >= 0 ? App.save.theme : 'tC';   /* الافتراضي: معبد ذهبي */
     st.classList.add(id);
     var b = UI.el('btn-theme');
     if (b) b.textContent = 'شكل ' + (THEMES.indexOf(id) + 1);
